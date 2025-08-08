@@ -2,3 +2,8 @@ pillow==10.4.0
 imageio==2.35.1
 imageio-ffmpeg==0.5.1
 numpy==2.0.1
+google-api-python-client==2.141.0
+google-auth==2.34.0
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+httplib2==0.22.0
